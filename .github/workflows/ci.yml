@@ -1,0 +1,22 @@
+name: Devops CI
+on:
+ push:
+jobs:
+ build:
+   
+   runs-on: ubuntu-latest
+   steps:
+
+     - uses: actions/checkout@v4
+
+     - name: build
+
+       run: echo "building project"
+
+     - name: test
+  
+       run: echo "testing project" 
+
+     - name: Finish
+
+       run: echo "CI Completed"
